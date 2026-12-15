@@ -1,0 +1,12 @@
+{
+    "files.exclude": {
+        ".cursor": true,
+        ".github": true,
+        ".claude": true,
+        ".windsurf": true,
+        ".agents": true,
+        ".codepen-sync.json": true,
+        ".codepen-status.json": true,
+        ".vscode": true
+    }
+}
