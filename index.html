@@ -2,11 +2,73 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="./style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
   </head>
   <body>
+    <main>
+      <header>
+        <p class="kicker">Winter snacks</p>
+        <h1>Hot chocolate</h1>
+        <p class="lede">Come in from the snow and dress the cup.</p>
+      </header>
+
+      <section class="stage" aria-label="A cup of hot chocolate">
+        <div class="window" aria-hidden="true">
+          <div class="moon"></div>
+          <span class="flake"></span>
+          <span class="flake"></span>
+        </div>
+
+        <div class="mug" id="mug">
+          <div class="steam" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="cane" aria-hidden="true"></div>
+          <div class="cup">
+            <div class="inside"></div>
+            <div class="cocoa">
+              <span class="glint"></span>
+              <span class="specks"></span>
+              <div class="float" id="float"></div>
+            </div>
+            <div class="cream" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+          <div class="handle" aria-hidden="true"></div>
+          <div class="saucer" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <div class="tray" role="group" aria-label="Toppings">
+        <button type="button" data-add="mallow">
+          <span class="swatch mallow" aria-hidden="true"></span>
+          Marshmallow
+        </button>
+        <button type="button" data-add="cream" aria-pressed="false">
+          <span class="swatch cream" aria-hidden="true"></span>
+          Cream
+        </button>
+        <button type="button" data-add="cinnamon" aria-pressed="false">
+          <span class="swatch dust" aria-hidden="true"></span>
+          Cinnamon
+        </button>
+        <button type="button" data-add="cane" aria-pressed="false">
+          <span class="swatch cane" aria-hidden="true"></span>
+          Candy cane
+        </button>
+        <button type="button" class="clear" data-add="clear">Empty cup</button>
+      </div>
+
+      <p class="status" id="status" aria-live="polite">Plain cocoa. It could use a marshmallow.</p>
+    </main>
 
     <script src="./script.js"></script>
   </body>
